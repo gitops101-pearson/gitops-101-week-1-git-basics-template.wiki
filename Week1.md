@@ -36,7 +36,7 @@ ssh-keygen -t rsa -b 4096
 ```
 cat id_rsa.pub | pbcopy
 ```
-6. Go to the **Copy public key to GithHub Section**
+6. Go to the [**Copy public key to GithHub**](#copy-public-key-to-github) section
 
 **On Windows**
 
@@ -54,7 +54,7 @@ explorer .
 6. Navigate and select **Notepad**
 7. Select all the content of the file
 8. Right click then select copy
-9. Go to the **Copy SSH URL** section
+9. Go to the [**Copy SSH URL**](#copy-ssh-url) section
 
 ### Copy public key to GitHub
 1. Open your browser and go to github.com
@@ -74,7 +74,7 @@ explorer .
 ![github_ssh_title](./screenshots/github_new_ssh_title.png)
 8. Click on the **Add New Key**
 ![github_add_key](./screenshots/github_add_ssh_key.png)
-9. Go to the **Copy SSH URL** section
+9. Go to the [**Copy SSH URL**](#copy-ssh-url) section
 
     
 ## Copy SSH URL 
@@ -83,7 +83,7 @@ explorer .
 2. Look for your repository. It should be called **week-1-git-basics-<USERNAME>** where `<USERNAME>` is the name of your GitHub username
 3. Click on the **Code** button then click on the **SSH**, finally click on the copy button
 ![copy_ssh](./screenshots/copy_ssh_url.png) 
-4. Go to the **Clone Repository** section
+4. Go to the [**Clone Repository**](#clone-repository) section
 
 ## Clone Repository
 
@@ -96,7 +96,7 @@ explorer .
 6. You should now see something like this: `git clone git@github.com:gitops101-pearson/week-1-git-basics-<USERNAME>.git`
 7. Press **enter**. You should see in Command Prompt cloning your repository
 8. Enter the command `dir` and you should see the folder titled `week-1-git-basics-<USERNAME>` where `<USERNAME>` is the name of your GitHub username
-9. Go to the **Create a new branch** section
+9. Go to the [**Create a new branch**](#create-a-new-branch) section
 
 **On Mac**
 1. Open Terminal.app
@@ -107,7 +107,7 @@ explorer .
 6. You should now see something like this: `git clone git@github.com:gitops101-pearson/week-1-git-basics-<USERNAME>.git`
 7. Press **enter**. You should see in Command Prompt cloning your repository
 8. Enter the command `ls` and you should see the folder titled `week-1-git-basics-<USERNAME>` where `<USERNAME>` is the name of your GitHub username
-9. Go to the **Create a new branch** section
+9. Go to the [**Create a new branch**](#create-a-new-branch) section
 
 > [!NOTE]
 > If you need help with this cloning the repo check out the following link for a demo:
@@ -130,7 +130,7 @@ explorer .
 ![vscode_create_from_origin_master](./screenshots/vscode/create_branch_from_origin_master.png)
 9. Enter a new branch name for example, **feat/new-text**
 ![vscode_gh_new_branch_name](./screenshots/vscode/enter_new_branch_name.png)
-10. Go to the **Stage a change** section
+10. Go to the [**Stage a change**](#stage-a-change) section
 
 ## Stage a change
 1. Click on the **Source Control** button from the previous section
@@ -140,7 +140,7 @@ explorer .
 
 3. Click on the **+** button on the top next to the file name
 ![vscode_stage_changes](./screenshots/vscode/stage_changes.png)
-4. Go to the **Commit changes** section
+4. Go to the [**Commit changes**](#commit-changes) section
 
 ## Commit changes
 1. Enter a commit message (for example: `feat: added a header`) in the text box below then press the **Commit** button
@@ -151,7 +151,8 @@ explorer .
 1. Click on the **Publish Branch** button
 
 ![vscode_publish_branch](./screenshots/vscode/push_change.png)
-2. Go to the **Create a Pull Request** section
+
+2. Go to the [**Create a Pull Request**](#create-a-pull-request) section
 
 ### Create a Pull Request
 1. Go to your repository in GitHub in your browser:
