@@ -1,7 +1,7 @@
 
 
 
-# Lesson 1
+# Week 1
 
 ---
 ## What is Git?
