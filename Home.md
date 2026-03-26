@@ -8,5 +8,5 @@ Welcome to the gitops-101-week-1-git-basics-template wiki!
 
 ## Lessons
 
-[Week 1: What is Git](https://github.com/gitops101-pearson/gitops-101-week-1-git-basics-template/wiki/What-is-Git)
-[Week 2: Intro to CI / CD](https://github.com/gitops101-pearson/gitops-101-week-1-git-basics-template/wiki/Introduction-to-CI-CD)
+- [Week 1: What is Git](https://github.com/gitops101-pearson/gitops-101-week-1-git-basics-template/wiki/What-is-Git)
+- [Week 2: Intro to CI / CD](https://github.com/gitops101-pearson/gitops-101-week-1-git-basics-template/wiki/Introduction-to-CI-CD)
