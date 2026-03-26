@@ -20,29 +20,19 @@ A workflow for moving code from one place to another
 ## Example
 User opens a pull request to submit a change 
 
-```
-~~~graph-easy --as=boxart
-digraph CICD_Flow {
-    rankdir=LR;
-    node [shape=rectangle, style=rounded];
-
-    PR -> CI;
-    CI -> Build;
-    Build -> Check;
-    Check -> Review;
-
-    Decision [shape=diamond, label="Approved?"];
-
-    Review -> Decision;
-    Decision -> Merge [label="Yes"];
-    Decision -> Change [label="No"];
-    Change -> Push
-    Push -> CI
-
-    Merge -> CD;
-    CD -> Deploy;
-}
-~~~
+```mermaid
+flowchart LR
+    PR --> CI 
+    CI --> Build
+    Build --> Check 
+    Check --> Review
+    Review --> Decision{Approved?}
+    Decision --> |Yes| Merge
+    Decision --> |No| Change 
+    Change --> Push
+    Push --> CI
+    Merge --> CD
+    CD --> Deploy
 ```
 
 ## CI Demonstration
