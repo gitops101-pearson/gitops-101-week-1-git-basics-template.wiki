@@ -14,3 +14,6 @@
 12. There should be a link next to the **About** section on the right 
 ![github_about](./screenshots/github_about.png)
 13. Click on it to view your website :D 
+
+> [!NOTE]
+> Review previous homeworks if you need help on cloning, creating branches, committing changes, etc
