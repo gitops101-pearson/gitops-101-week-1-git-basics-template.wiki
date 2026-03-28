@@ -1,5 +1,3 @@
-# Week 3
-
 1. Clone the repository
 2. Create a new branch
 3. Update the `index.html` with your own custom changes. Feel free to add more html files
