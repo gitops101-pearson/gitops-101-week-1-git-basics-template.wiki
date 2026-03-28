@@ -1,4 +1,4 @@
-# Week 3 - GitOps
+# Week 3
 
 ---
 ## What is GitOps
